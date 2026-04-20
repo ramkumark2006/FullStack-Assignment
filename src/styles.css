@@ -1,1 +1,51 @@
-/* You can add global styles to this file, and also import other style files */
+/* Custom Variable Colors */
+:root {
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --soft-bg: #f4f7f6;
+}
+
+body {
+  background-color: var(--soft-bg);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07) !important;
+  transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Modern Button */
+.btn-primary {
+  background: var(--primary-gradient);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Status Badges */
+.badge-paid {
+  background-color: #e6fffa;
+  color: #2c7a7b;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.badge-pending {
+  background-color: #fff5f5;
+  color: #c53030;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}

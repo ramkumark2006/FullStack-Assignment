@@ -1,0 +1,22 @@
+<div class="container mt-4 border p-4 bg-light rounded">
+  <h3>Add New Student Fee Record</h3>
+  <form (ngSubmit)="saveStudent()">
+    <div class="row mb-3">
+      <div class="col">
+        <input type="text" name="name" [(ngModel)]="newStudent.name" class="form-control" placeholder="Student Name" required>
+      </div>
+      <div class="col">
+        <input type="text" name="roll" [(ngModel)]="newStudent.rollNo" class="form-control" placeholder="Roll Number" required>
+      </div>
+    </div>
+    <div class="row mb-3">
+      <div class="col">
+        <input type="number" name="total" [(ngModel)]="newStudent.totalFee" class="form-control" placeholder="Total Fee Amount">
+      </div>
+      <div class="col">
+        <input type="number" name="paid" [(ngModel)]="newStudent.paidAmount" class="form-control" placeholder="Amount Paid">
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary w-100">Add Student Record</button>
+  </form>
+</div>

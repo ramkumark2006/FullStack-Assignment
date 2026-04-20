@@ -1,3 +1,4 @@
+import { FormsModule } from '@angular/forms'; // Add this line
 import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideRouter } from '@angular/router';
 

@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Student Fee Records</h2>
+  
+  <table class="table table-hover border">
+    <thead class="table-dark">
+      <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Total Fee</th>
+        <th>Paid Amount</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let student of students">
+        <td>{{ student.rollNo }}</td>
+        <td>{{ student.name }}</td>
+        <td>${{ student.totalFee }}</td>
+        <td>${{ student.paidAmount }}</td>
+        <td>
+          <!-- Conditional badges for Status -->
+          <span class="badge" 
+                [ngClass]="student.status === 'Paid' ? 'bg-success' : 'bg-danger'">
+            {{ student.status }}
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
